@@ -1,0 +1,75 @@
+@extends(config('guestpro.theme').'._layout.base',[
+    'base' => $base,
+    'page_data' => $data
+    ])
+@section('custom_css')
+  @include(config('guestpro.theme').'._partials.css_async', ['href' => \App\Support\Aset::url('assets/disc/Lightpick-master/css/lightpick.css')])
+@stop
+@section('content')
+<h1 class="seo-h1" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">{{ strip_tags(($data['title'] ?? '') ?: ($data['name'] ?? ($base['company']['name'] ?? ''))) }}</h1>
+@if($base['general_setting']['use_pop_up_offers'])
+  @if($base['general_setting']['pop_up_route_show'] == '*')
+    @include(config('guestpro.theme').'._partials.popup',[
+      'popup'=>$base['general_setting']
+      ])
+  @endif
+@endif
+<!-- top section -->
+<div class="section section-header">
+  @include(config('guestpro.theme').'._partials.foto', ['src' => $data['image'], 'alt' => $data['title'] ?? '', 'kelas' => 'w-100 top-section', 'gaya' => 'height: 450px !important;', 'prioritas' => true])
+</div>
+
+<!-- Information -->
+<div class="section section-we-do-1 pb-0">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-md-7 mb-4">
+        <h3 class="mb-3 mt-0" role="heading" aria-level="2">{{$data['title']}}</h3>
+        <div class="root-full-p">
+          <p>{!! $data['description'] !!}</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-md-offset-2">
+        <div class="row section-contact-2">
+          <div class="title mb-4">
+            <h4 class="mt-0" role="heading" aria-level="2">Check Availabilty</h4>
+            <div class="separator-container">
+                <div class="separator line-separator">✻</div>
+            </div>
+          </div>
+          <div class="col-md-12 mb-1">
+            <div class="form-group">
+              <label for="sdb_arrival-input">Arrival Date</label>
+              <input class="sdb_arrival-input form-control" id="sdb_arrival-input" type="text" onchange="up_gp_bkforms('sdb')" placeholder="Arrival">
+              <input class="sdb_core-arrival-input" id="sdb_core-arrival-input" type="hidden">
+            </div>
+          </div>
+          <div class="col-md-12 mb-1">
+            <div class="form-group">
+              <label for="sdb_departure-input">Departure Date</label>
+              <input class="sdb_departure-input form-control" id="sdb_departure-input" type="text" onchange="up_gp_bkforms('sdb')" placeholder="Departure">
+              <input class="sdb_core-departure-input" id="sdb_core-departure-input" type="hidden">
+            </div>
+          </div>
+          <div class="col-md-12 mb-1">
+            <div class="form-group">
+              <label for="sdb_promocode-input">Promo Code</label>
+              <input class="sdb_promocode-input form-control" id="sdb_promocode-input" type="text" onchange="up_gp_bkforms('sdb')" ontype="up_gp_bkforms('sdb')" placeholder="Promo Code">
+            </div>
+          </div>
+          <div class="col-md-12">
+            <div class="form-group">
+              <div id="sdb_button_handle" data-situs="{{ url('/') }}/">
+                  <a href="{{ route('booking') }}" class="sdb_button_handle btn btn-black btn-contact w-100">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+@stop
+@section('custom_js')
+@include(config('guestpro.theme').'._partials.skrip', ['form_lama' => true])
+@stop

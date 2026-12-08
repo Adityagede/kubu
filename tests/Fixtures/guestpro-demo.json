@@ -1,0 +1,194 @@
+{
+  "home": {
+    "news_and_events": {
+      "is_show": 0
+    },
+    "description": "Pratinjau tema smooth_and_solid dengan data contoh dan aset bawaan proyek.",
+    "nearby": {
+      "is_show": 0
+    },
+    "rooms": {
+      "use_view_more_button": 1,
+      "show_list": [
+        {
+          "id": 1,
+          "description": "Data contoh untuk pengujian tampilan lokal.",
+          "slug": "kamar-contoh",
+          "name": "Kamar Contoh",
+          "image": [
+            {
+              "image_url": "@SITE@/smooth_and_solid/img/room/1.jpg"
+            }
+          ]
+        }
+      ],
+      "title": "Rooms",
+      "is_show": 1
+    },
+    "sub_title": "Pratinjau lokal - data contoh",
+    "image_list": [
+      {
+        "title": "Foto contoh",
+        "image_url": "@SITE@/smooth_and_solid/img/slider/1.jpeg"
+      }
+    ],
+    "facility": {
+      "is_show": 0
+    },
+    "special_offers": {
+      "is_show": 0
+    },
+    "title": "Kubu Tropis"
+  },
+  "room": {
+    "description": "Daftar kamar contoh untuk uji lokal.",
+    "title": "Rooms",
+    "image": "@SITE@/smooth_and_solid/img/slider/1.jpeg",
+    "detail_list": {
+      "data": [
+        {
+          "id": 1,
+          "description": "Data contoh untuk pengujian tampilan lokal.",
+          "slug": "kamar-contoh",
+          "name": "Kamar Contoh",
+          "image": [
+            {
+              "image_url": "@SITE@/smooth_and_solid/img/room/1.jpg"
+            }
+          ],
+          "max_adults": 2,
+          "max_children": 1,
+          "min_stay": 1,
+          "facility": []
+        }
+      ]
+    }
+  },
+  "base": {
+    "company": {
+      "location_embed_map": "about:blank",
+      "longitude": "",
+      "phone": "",
+      "name": "Kubu Tropis",
+      "email": "preview@example.invalid",
+      "address": "Ubud, Bali (demo lokal)",
+      "latitude": "",
+      "code": "demo",
+      "title": "Kubu Tropis"
+    },
+    "footer": [],
+    "navbar": [
+      {
+        "title": "Home",
+        "direct_page": "BASE_HOME",
+        "use_direct_page": 1
+      },
+      {
+        "title": "Rooms",
+        "direct_page": "BASE_ROOMS",
+        "use_direct_page": 1
+      },
+      {
+        "use_direct_page": 1,
+        "title": "Facilities",
+        "direct_page": "BASE_FACILITY"
+      },
+      {
+        "use_direct_page": 1,
+        "title": "Gallery",
+        "direct_page": "BASE_GALLERY"
+      },
+      {
+        "use_direct_page": 1,
+        "title": "Contact",
+        "direct_page": "BASE_CONTACT_LOCATION"
+      }
+    ],
+    "general_setting": {
+      "use_pop_up_offers": 0,
+      "footer_image": "@SITE@/smooth_and_solid/img/bg.jpg",
+      "use_custom_header_code": 0,
+      "youtube_url": "",
+      "use_custom_css": 0,
+      "tripadvisor_url": "",
+      "favicon": "@SITE@/smooth_and_solid/img/favicon.ico",
+      "whatsapp_no": "",
+      "google_my_business_url": "",
+      "instagram_url": "",
+      "social_media_title": "Social",
+      "facebook_url": "",
+      "use_custom_contact": 0,
+      "logo": "@SITE@/smooth_and_solid/img/logo.png",
+      "color_setting": [
+        {
+          "code": "primary-color",
+          "color": "#285747"
+        },
+        {
+          "code": "secondary-color",
+          "color": "#26312c"
+        }
+      ],
+      "contact_detail_title": "Contact",
+      "enable_nav_title": 1,
+      "enable_nav_logo": 0,
+      "title": "Kubu Tropis",
+      "g_captcha_site_key": ""
+    }
+  },
+  "room/kamar-contoh": {
+    "id": 1,
+    "description": "Data contoh untuk pengujian tampilan lokal.",
+    "slug": "kamar-contoh",
+    "name": "Kamar Contoh",
+    "image": [
+      {
+        "image_url": "@SITE@/smooth_and_solid/img/room/1.jpg"
+      }
+    ],
+    "max_adults": 2,
+    "max_children": 1,
+    "min_stay": 1,
+    "facility": []
+  },
+  "contact": {
+    "is_show_maps": 0,
+    "image": "@SITE@/smooth_and_solid/img/slider/1.jpeg",
+    "is_show_phone": 0,
+    "title": "Contact & Location",
+    "is_show_address": 1,
+    "is_show_email": 0,
+    "description": "Pratinjau kontak. Pengiriman dinonaktifkan di demo."
+  },
+  "facility": {
+    "detail_list": [
+      {
+        "name": "Wi-Fi",
+        "image_url": "@SITE@/smooth_and_solid/img/plus.png"
+      }
+    ],
+    "image": "@SITE@/smooth_and_solid/img/slider/1.jpeg",
+    "title": "Facilities",
+    "description": "Fasilitas contoh Kubu Tropis."
+  },
+  "gallery": {
+    "detail_list": {
+      "data": [
+        {
+          "title": "Foto contoh",
+          "image_list": [
+            {
+              "image_url": "@SITE@/smooth_and_solid/img/slider/1.jpeg",
+              "title": "Foto contoh",
+              "id": "foto-contoh"
+            }
+          ],
+          "id": "galeri-contoh"
+        }
+      ]
+    },
+    "image": "@SITE@/smooth_and_solid/img/slider/1.jpeg",
+    "title": "Gallery",
+    "description": "Galeri dari aset bawaan proyek."
+  }
+}

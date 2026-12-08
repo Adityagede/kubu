@@ -1,0 +1,12 @@
+# Cache font tema (nama font tidak berubah). Ditaruh di sini supaya public/.htaccess, yang bisa berisi
+# pengaturan PHP dari cPanel, tidak perlu diedit.
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType font/woff "access 1 year"
+    ExpiresByType font/woff2 "access 1 year"
+    ExpiresByType font/ttf "access 1 year"
+    ExpiresByType application/font-woff "access 1 year"
+    ExpiresByType application/font-woff2 "access 1 year"
+    ExpiresByType application/x-font-woff "access 1 year"
+    ExpiresByType application/x-font-ttf "access 1 year"
+</IfModule>

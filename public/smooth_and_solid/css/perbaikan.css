@@ -1,0 +1,28 @@
+/* Perbaikan performa & aksesibilitas (30 Nov 2026). Dimuat setelah style.min.css. */
+
+/* Foto pengisi kotak (_partials/foto): sama seperti background cover + center */
+.foto-cover{display:block;object-fit:cover;object-position:center}
+
+/* Slider beranda: foto dipotong rapi, bukan ditarik */
+img.img-slider-height{object-fit:cover;object-position:center}
+
+/* Ikon Material: tulisan seperti "expand_more" tidak melebar selagi font dimuat */
+.material-icons{display:inline-block;width:1em;overflow:hidden;white-space:nowrap}
+
+/* Tempat reCAPTCHA (tinggi 78px) disiapkan dulu supaya form tidak bergeser saat dimuat */
+.g-recaptcha{min-height:78px}
+
+/* Kontras teks minimal 4,5:1 (tema memberi opacity 0.8-0.9 pada tombol dan link) */
+.section-contact-2 label{color:#595959}
+.text-gray,.home-desc p,.title p,p.sub-room-1,.section p.sub-room-1,.desc-content p,.root-full-p p,.section .add-animation>p{color:#666}
+.box-rooms h3,h3 a{color:#595959}
+.btn-default,.g-btn-primary{color:#595959;opacity:1}
+.section a{opacity:1}
+.section .over-area{opacity:0}
+.section .over-area:hover{opacity:1}
+
+/* Link menu footer cukup besar untuk disentuh (minimal 24px) */
+.footer nav ul li a{display:inline-block;min-height:24px}
+
+/* rubick.css memanggil img/pattern.png yang tidak pernah ada (404 di console) */
+.pattern-image:after{background-image:none}
